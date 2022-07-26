@@ -365,15 +365,16 @@ Returns the details of a user specified by its id.
   - Body:
 
   ```json
-  {
-    "id": 1,
-    "firstName": "John",
-    "lastName": "Doe",
-    "username": "jswizzle",
-    "city": "Dallas",
-    "state": "Texas",
-    "profilePicUrl": "/images/h9a920lfsjfh.png"
-  }
+ {
+      "id": 1,
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john.doe@aol.net",
+      "username": "jswizzle",
+      "profilePicUrl": "/images/j29a920ldnd0.png",
+      "city": "Philadelphia",
+      "state": "Pennsylvania"
+    }
   ```
 
 - Errors Response: Couldn't find a User with the specified id
