@@ -364,8 +364,8 @@ Returns the details of a user specified by its id.
     - Content-Type: `application/json`
   - Body:
 
-  ```json
- {
+    ```json
+    {
       "id": 1,
       "firstName": "John",
       "lastName": "Doe",
@@ -375,7 +375,7 @@ Returns the details of a user specified by its id.
       "city": "Philadelphia",
       "state": "Pennsylvania"
     }
-  ```
+    ```
 
 - Errors Response: Couldn't find a User with the specified id
 
