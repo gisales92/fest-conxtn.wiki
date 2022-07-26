@@ -1,8 +1,6 @@
-# `FestConxtn`
+# `FestConxtn` API Documentation
 
 For a live demo of this api go to: PLACE LINK HERE
-
-## API Documentation
 
 All routes are prefaced with `/api/`
 
@@ -44,6 +42,96 @@ correct role(s) or permission(s).
     {
       "message": "Forbidden",
       "statusCode": 403
+    }
+    ```
+
+### All endpoints that utilize userId
+
+All endpoints that use a :userId parameter in the URL of the request.
+
+- Error Response: User not found
+
+  - Status Code: `404`
+  - Headers:
+    - Content-Type: `application/json`
+  - Body:
+
+    ```json
+    {
+      "message": "Unable to find a User with that ID",
+      "statusCode": 404
+    }
+    ```
+
+### All endpoints that utilize eventId
+
+All endpoints that use an :eventId parameter in the URL of the request.
+
+- Error Response: Event not found
+
+  - Status Code: `404`
+  - Headers:
+    - Content-Type: `application/json`
+  - Body:
+
+    ```json
+    {
+      "message": "Unable to find an Event with that ID",
+      "statusCode": 404
+    }
+    ```
+
+### All endpoints that utilize genreId
+
+All endpoints that use a :genreId parameter in the URL of the request.
+
+- Error Response: User not found
+
+  - Status Code: `404`
+  - Headers:
+    - Content-Type: `application/json`
+  - Body:
+
+    ```json
+    {
+      "message": "Unable to find a Genre with that ID",
+      "statusCode": 404
+    }
+    ```
+
+### All endpoints that utilize postId
+
+All endpoints that use a :postId parameter in the URL of the request.
+
+- Error Response: User not found
+
+  - Status Code: `404`
+  - Headers:
+    - Content-Type: `application/json`
+  - Body:
+
+    ```json
+    {
+      "message": "Unable to find a Post with that ID",
+      "statusCode": 404
+    }
+    ```
+
+### All endpoints that utilize replyId
+
+All endpoints that use a :replyId parameter in the URL of the request.
+
+- Error Response: User not found
+
+  - Status Code: `404`
+  - Headers:
+    - Content-Type: `application/json`
+  - Body:
+
+    ```json
+    {
+      "message": "Unable to find a Reply with that ID",
+      "statusCode": 404
     }
     ```
 
@@ -283,7 +371,8 @@ Returns the details of a user specified by its id.
     "lastName": "Doe",
     "username": "jswizzle",
     "city": "Dallas",
-    "state": "Texas"
+    "state": "Texas",
+    "profilePicUrl": "/images/h9a920lfsjfh.png"
   }
   ```
 
@@ -340,7 +429,7 @@ Returns the details of a user specified by its id.
         "zipCode": "15237",
         "mainPicUrl": "/images/j29a920ldnd0.png",
         "description": "Welcome Campers to Dirtybird Campout - the most unique festival experience in the world. Your counselors are your favorite DJs. Your campmates - fellow fans from across the planet. And your itinerary - anything you can dream up!",
-        "link": "dirtybirdcampout.com"
+        "link": "https://dirtybirdcampout.com"
       }
     ]
   }
@@ -383,7 +472,7 @@ Returns the details of an event specified by its id.
       "zipCode": "15237",
       "mainPicUrl": "/images/j29a920ldnd0.png",
       "description": "Welcome Campers to Dirtybird Campout - the most unique festival experience in the world. Your counselors are your favorite DJs. Your campmates - fellow fans from across the planet. And your itinerary - anything you can dream up!",
-      "link": "dirtybirdcampout.com",
+      "link": "https://dirtybirdcampout.com",
       "images": [
         "/images/j29a920ldnd0.png",
         "/images/jjoaiw29.jpg",
@@ -445,7 +534,7 @@ Get all Events who's Genre id matches the specified genreId.
         "zipCode": "15237",
         "mainPicUrl": "/images/j29a920ldnd0.png",
         "description": "Welcome Campers to Dirtybird Campout - the most unique festival experience in the world. Your counselors are your favorite DJs. Your campmates - fellow fans from across the planet. And your itinerary - anything you can dream up!",
-        "link": "dirtybirdcampout.com"
+        "link": "https://dirtybirdcampout.com"
       }
     ]
   }
@@ -698,7 +787,7 @@ Get all Events that have been RSVP'd to by the User with the specified userId.
           "zipCode": "15237",
           "mainPicUrl": "/images/j29a920ldnd0.png",
           "description": "Welcome Campers to Dirtybird Campout - the most unique festival experience in the world. Your counselors are your favorite DJs. Your campmates - fellow fans from across the planet. And your itinerary - anything you can dream up!",
-          "link": "dirtybirdcampout.com"
+          "link": "https://dirtybirdcampout.com"
         }
       ],
       "interested": [
@@ -720,7 +809,7 @@ Get all Events that have been RSVP'd to by the User with the specified userId.
           "zipCode": "15237",
           "mainPicUrl": "/images/j29a920ldnd0.png",
           "description": "Welcome Campers to Dirtybird Campout - the most unique festival experience in the world. Your counselors are your favorite DJs. Your campmates - fellow fans from across the planet. And your itinerary - anything you can dream up!",
-          "link": "dirtybirdcampout.com"
+          "link": "https://dirtybirdcampout.com"
         }
       ]
     }
@@ -767,7 +856,7 @@ Get all Events that have been RSVP'd to by the current User.
           "zipCode": "15237",
           "mainPicUrl": "/images/j29a920ldnd0.png",
           "description": "Welcome Campers to Dirtybird Campout - the most unique festival experience in the world. Your counselors are your favorite DJs. Your campmates - fellow fans from across the planet. And your itinerary - anything you can dream up!",
-          "link": "dirtybirdcampout.com"
+          "link": "https://dirtybirdcampout.com"
         }
       ],
       "interested": [
@@ -789,7 +878,7 @@ Get all Events that have been RSVP'd to by the current User.
           "zipCode": "15237",
           "mainPicUrl": "/images/j29a920ldnd0.png",
           "description": "Welcome Campers to Dirtybird Campout - the most unique festival experience in the world. Your counselors are your favorite DJs. Your campmates - fellow fans from across the planet. And your itinerary - anything you can dream up!",
-          "link": "dirtybirdcampout.com"
+          "link": "https://dirtybirdcampout.com"
         }
       ]
     }
@@ -1396,7 +1485,7 @@ Gets all the Messages that have been sent to or sent by the current User.
 ```json
 {
   "messages": {
-    "received": [
+    "2": [
       {
         "id": 1,
         "sender": {
@@ -1412,24 +1501,6 @@ Gets all the Messages that have been sent to or sent by the current User.
         "body": "Direct message body text",
         "time": "2022-07-26 21:39:36",
         "read": false
-      }
-    ],
-    "sent": [
-      {
-        "id": 2,
-        "sender": {
-          "id": 2,
-          "username": "kdawg",
-          "profilePicUrl": "/images/h9a920lfsjfh.png"
-        },
-        "recipient": {
-          "id": 1,
-          "username": "jswizzle",
-          "profilePicUrl": "/images/j29a920ldnd0.png"
-        },
-        "body": "Direct message body text",
-        "time": "2022-07-26 21:39:36",
-        "read": true
       }
     ]
   }
