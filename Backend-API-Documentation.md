@@ -85,7 +85,7 @@ All endpoints that use an :eventId parameter in the URL of the request.
 
 All endpoints that use a :genreId parameter in the URL of the request.
 
-- Error Response: User not found
+- Error Response: Genre not found
 
   - Status Code: `404`
   - Headers:
@@ -103,7 +103,7 @@ All endpoints that use a :genreId parameter in the URL of the request.
 
 All endpoints that use a :postId parameter in the URL of the request.
 
-- Error Response: User not found
+- Error Response: Post not found
 
   - Status Code: `404`
   - Headers:
@@ -121,7 +121,7 @@ All endpoints that use a :postId parameter in the URL of the request.
 
 All endpoints that use a :replyId parameter in the URL of the request.
 
-- Error Response: User not found
+- Error Response: Reply not found
 
   - Status Code: `404`
   - Headers:
