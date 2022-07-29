@@ -739,10 +739,6 @@ Get a list of all the possible RSVP options
         {
           "id": 2,
           "type": "interested"
-        },
-        {
-          "id": 3,
-          "type": "not interested"
         }
       ]
     }
