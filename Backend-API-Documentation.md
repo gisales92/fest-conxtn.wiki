@@ -389,7 +389,7 @@ Returns the details of a user specified by its id.
 
     ```json
     {
-      "message": "User couldn't be found",
+      "message": "Unable to find a User with that ID",
       "statusCode": 404
     }
     ```
