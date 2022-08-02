@@ -1002,7 +1002,7 @@ Gets all the posts that have been created for an Event specified by eventId.
         },
         "title": "Who's excited?",
         "body": "I'm looking forward to seeing everyone in a few months! Message me or reply if you want to meet up!",
-        "time": "2022-07-25 20:39:36"
+        "time": "2022-07-25T14:48:00.000Z"
       }
     ]
   }
@@ -1053,7 +1053,7 @@ Make a Post to an Event specified by its eventId.
     },
     "title": "Who's excited?",
     "body": "I'm looking forward to seeing everyone in a few months! Message me or reply if you want to meet up!",
-    "time": "2022-07-25 20:39:36"
+    "time": "2022-07-25T14:48:00.000Z"
   }
   ```
 
@@ -1093,7 +1093,7 @@ Gets all the Posts that have been created by a User specified by userId.
       },
       "title": "Who's excited?",
       "body": "I'm looking forward to seeing everyone in a few months! Message me or reply if you want to meet up!",
-      "time": "2022-07-25 20:39:36"
+      "time": "2022-07-25T14:48:00.000Z"
     }
   ]
 }
@@ -1135,7 +1135,7 @@ Gets all the Posts that have been created by the current User.
       },
       "title": "Who's excited?",
       "body": "I'm looking forward to seeing everyone in a few months! Message me or reply if you want to meet up!",
-      "time": "2022-07-25 20:39:36"
+      "time": "2022-07-25T14:48:00.000Z"
     }
   ]
 }
@@ -1186,7 +1186,7 @@ Updates a Post made by the current User specified by its postId.
     },
     "title": "Updated title",
     "body": "Updated post body",
-    "time": "2022-07-25 20:39:36"
+    "time": "2022-07-25T14:48:00.000Z"
   }
   ```
 
@@ -1247,7 +1247,7 @@ Gets all the replies that have been created for a Post specified by postId.
         },
         "postId": 1,
         "body": "Yeah, me too!",
-        "time": "2022-07-25 21:39:36"
+        "time": "2022-07-25T14:48:00.000Z"
       }
     ]
   }
@@ -1291,7 +1291,7 @@ Reply to a Post specified by its postId.
     },
     "postId": 1,
     "body": "Yeah, me too!",
-    "time": "2022-07-25 21:39:36"
+    "time": "2022-07-25T14:48:00.000Z"
   }
   ```
 
@@ -1325,7 +1325,7 @@ Gets all the replies that have been created by a User specified by userId.
       },
       "postId": 1,
       "body": "Yeah, me too!",
-      "time": "2022-07-25 21:39:36"
+      "time": "2022-07-25T14:48:00.000Z"
     }
   ]
 }
@@ -1361,7 +1361,7 @@ Gets all the Replies that have been created by the current User.
       },
       "postId": 1,
       "body": "Yeah, me too!",
-      "time": "2022-07-25 21:39:36"
+      "time": "2022-07-25T14:48:00.000Z"
     }
   ]
 }
@@ -1405,7 +1405,7 @@ Updates a Reply made by the current User specified by its replyId.
     },
     "postId": 1,
     "body": "Updated reply body",
-    "time": "2022-07-25 21:39:36"
+    "time": "2022-07-25T14:48:00.000Z"
   }
   ```
 
@@ -1471,7 +1471,7 @@ Gets all the Messages that have been sent to or sent by the current User.
           "profilePicUrl": "/images/h9a920lfsjfh.png"
         },
         "body": "Direct message body text",
-        "time": "2022-07-26 21:39:36",
+        "time": "2022-07-26T14:48:00.000Z",
         "read": false
       }
     ]
@@ -1522,7 +1522,7 @@ Sends a Message.
       "profilePicUrl": "/images/h9a920lfsjfh.png"
     },
     "body": "Direct message body text",
-    "time": "2022-07-26 21:39:36",
+    "time": "2022-07-26T14:48:00.000Z",
     "read": false
   }
   ```
