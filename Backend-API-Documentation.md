@@ -486,7 +486,7 @@ Returns the details of an event specified by its id.
 
     ```json
     {
-      "message": "Event couldn't be found",
+      "message": "Unable to find an Event with that ID",
       "status_code": 404
     }
     ```
