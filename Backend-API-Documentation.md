@@ -419,10 +419,6 @@ Returns the details of a user specified by its id.
         "id": 1,
         "name": "Dirtybird Campout",
         "url": "dirtybird-campout",
-        "owner": {
-          "id": 1,
-          "username": "jswizzle"
-        },
         "genre": "House",
         "startDate": "2022-10-07",
         "endDate": "2022-10-09",
@@ -462,10 +458,6 @@ Returns the details of an event specified by its id.
       "id": 1,
       "name": "Dirtybird Campout",
       "url": "dirtybird-campout",
-      "owner": {
-        "id": 1,
-        "username": "jswizzle"
-      },
       "genre": "House",
       "startDate": "2022-10-07",
       "endDate": "2022-10-09",
@@ -524,10 +516,6 @@ Get all Events who's Genre id matches the specified genreId.
         "id": 1,
         "name": "Dirtybird Campout",
         "url": "dirtybird-campout",
-        "owner": {
-          "id": 1,
-          "username": "jswizzle"
-        },
         "genre": "House",
         "startDate": "2022-10-07",
         "endDate": "2022-10-09",
@@ -773,10 +761,6 @@ Get all Events that have been RSVP'd to by the User with the specified userId.
           "id": 1,
           "name": "Dirtybird Campout",
           "url": "dirtybird-campout",
-          "owner": {
-            "id": 1,
-            "username": "jswizzle"
-          },
           "genre": "House",
           "startDate": "2022-10-07",
           "endDate": "2022-10-09",
