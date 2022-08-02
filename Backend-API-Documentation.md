@@ -201,8 +201,11 @@ information.
       "id": 1,
       "firstName": "John",
       "lastName": "Doe",
-      "username": "jswizzle",
       "email": "john.doe@aol.net",
+      "username": "jswizzle",
+      "profilePicUrl": "/images/j29a920ldnd0.png",
+      "city": "Philadelphia",
+      "state": "Pennsylvania"
       "token": ""
     }
     ```
