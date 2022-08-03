@@ -1380,8 +1380,6 @@ Updates a Reply made by the current User specified by its replyId.
 
     ```json
     {
-      "userId": 1,
-      "postId": 1,
       "body": "Updated reply body"
     }
     ```
