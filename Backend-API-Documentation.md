@@ -1156,8 +1156,6 @@ Updates a Post made by the current User specified by its postId.
 
     ```json
     {
-      "userId": 1,
-      "eventId": 1,
       "title": "Updated title",
       "body": "Updated post body"
     }
