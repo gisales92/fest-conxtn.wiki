@@ -1527,7 +1527,6 @@ Sends a Message.
 
     ```json
     {
-      "id": 1,
       "senderId": 1,
       "recipientId": 2,
       "body": "Direct message body text"
