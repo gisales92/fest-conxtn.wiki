@@ -1475,6 +1475,43 @@ Gets all the Messages that have been sent to or sent by the current User.
 }
 ```
 
+### Mark a current user's message as read, specified by messageId
+
+Marks a Message that has been sent to the current User as read.
+
+- Require authentication: `true`
+- Request
+
+  - Method: `GET`
+  - URL: `/my/messages/:messageId`
+  - Body: None
+
+- Successful Response
+
+  - Status Code: `200`
+  - Headers:
+    - Content-Type: `application/json`
+  - Body:
+
+```json
+{
+    "id": 1,
+    "sender": {
+        "id": 2,
+        "username": "Strawhat_Luffy",
+        "profilePicUrl": "image/upload/v1658975328/straw-hat-jolly-roger- joaks_t3w08o.jpg"
+    },
+    "recipient": {
+        "id": 1,
+        "username": "Demo-lition",
+        "profilePicUrl": "/image/upload/v1658976281/concert-3084876_960_720_alhnbw.jpg"
+    },
+    "body": "Hey! Do you want to join my crew?",
+    "time": "2022-08-01T19:33:01.328Z",
+    "read": true
+}
+```
+
 ### Send a Message
 
 Sends a Message.
