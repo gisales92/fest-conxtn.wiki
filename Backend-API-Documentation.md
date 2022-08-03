@@ -47,7 +47,7 @@ correct role(s) or permission(s).
 
 ### All endpoints that utilize userId
 
-All endpoints that use a :userId parameter in the URL of the request.
+All endpoints that use a :userId parameter in the URL of the request or in the request body.
 
 - Error Response: User not found
 
@@ -65,7 +65,7 @@ All endpoints that use a :userId parameter in the URL of the request.
 
 ### All endpoints that utilize eventId
 
-All endpoints that use an :eventId parameter in the URL of the request.
+All endpoints that use an :eventId parameter in the URL of the request or in the request body.
 
 - Error Response: Event not found
 
@@ -83,7 +83,7 @@ All endpoints that use an :eventId parameter in the URL of the request.
 
 ### All endpoints that utilize genreId
 
-All endpoints that use a :genreId parameter in the URL of the request.
+All endpoints that use a :genreId parameter in the URL of the request or in the request body.
 
 - Error Response: Genre not found
 
@@ -101,7 +101,7 @@ All endpoints that use a :genreId parameter in the URL of the request.
 
 ### All endpoints that utilize postId
 
-All endpoints that use a :postId parameter in the URL of the request.
+All endpoints that use a :postId parameter in the URL of the request or in the request body.
 
 - Error Response: Post not found
 
@@ -117,9 +117,27 @@ All endpoints that use a :postId parameter in the URL of the request.
     }
     ```
 
+### All endpoints that utilize messageId
+
+All endpoints that use a :messageId parameter in the request body.
+
+- Error Response: Reply not found
+
+  - Status Code: `404`
+  - Headers:
+    - Content-Type: `application/json`
+  - Body:
+
+    ```json
+    {
+      "message": "Unable to find a message with that ID",
+      "statusCode": 404
+    }
+    ```
+
 ### All endpoints that utilize replyId
 
-All endpoints that use a :replyId parameter in the URL of the request.
+All endpoints that use a :replyId parameter in the URL of the requestor in the request body.
 
 - Error Response: Reply not found
 
@@ -132,6 +150,26 @@ All endpoints that use a :replyId parameter in the URL of the request.
     {
       "message": "Unable to find a Reply with that ID",
       "statusCode": 404
+    }
+    ```
+
+### Validation errors
+
+All post/put endpoints with information that is validated.
+
+- Error Response: Validation Error
+
+  - Status Code: `400`
+  - Headers:
+    - Content-Type: `application/json`
+  - Body:
+
+    ```json
+    {
+      "message": {
+          "field": "Description of validation error"
+      },
+      "statusCode": 400
     }
     ```
 
