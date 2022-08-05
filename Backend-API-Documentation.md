@@ -506,12 +506,7 @@ Returns the details of an event specified by its id.
       "zipCode": "15237",
       "mainPicUrl": "/images/j29a920ldnd0.png",
       "description": "Welcome Campers to Dirtybird Campout - the most unique festival experience in the world. Your counselors are your favorite DJs. Your campmates - fellow fans from across the planet. And your itinerary - anything you can dream up!",
-      "link": "https://dirtybirdcampout.com",
-      "images": [
-        "/images/j29a920ldnd0.png",
-        "/images/jjoaiw29.jpg",
-        "/images/jsaowoo929.png"
-      ]
+      "link": "https://dirtybirdcampout.com"
     }
     ```
 
