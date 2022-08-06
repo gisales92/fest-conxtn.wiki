@@ -1299,7 +1299,6 @@ Reply to a Post specified by its postId.
     ```json
     {
       "userId": 1,
-      "postId": 1,
       "body": "Yeah, me too!"
     }
     ```
