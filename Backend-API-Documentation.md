@@ -1057,7 +1057,6 @@ Make a Post to an Event specified by its eventId.
     ```json
     {
       "userId": 1,
-      "eventId": 1,
       "title": "Who's excited?",
       "body": "I'm looking forward to seeing everyone in a few months! Message me or reply if you want to meet up!"
     }
