@@ -389,13 +389,13 @@ Log out a user
 
 ### Get Details of a User by Id
 
-Returns the details of a user specified by its id.
+Returns the details of a user specified by username.
 
 - Require authentication: `false`
 - Request
 
   - Method: `GET`
-  - URL: `/users/:userId`
+  - URL: `/users/:username`
   - Body: `none`
 
 - Successful Response
