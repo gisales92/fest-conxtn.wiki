@@ -1,6 +1,7 @@
 # Slices of State
 
-```state: {
+```
+state: {
       ui: {},
       session: {},
       events: {},
@@ -8,4 +9,5 @@
       user: {},
       posts: {},
       replies: {},
-}```
+}
+```
