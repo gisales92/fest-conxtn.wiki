@@ -1,6 +1,6 @@
 # `FestConxtn` API Documentation
 
-For a live demo of this api go to: PLACE LINK HERE
+For a live demo of this api go to: https://fest-conxtn.herokuapp.com/api
 
 All routes are prefaced with `/api/`
 
