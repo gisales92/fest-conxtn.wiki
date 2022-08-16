@@ -4,7 +4,7 @@
 `/login`
 ## Sign Up
 `/signup`
-## Events sorted by Genre
+## Events Sorted by Genre
 `/genres/:genreName`
 ## Event Page
 `/events/:eventUrl`
