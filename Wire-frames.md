@@ -25,9 +25,35 @@
 * The modal form that pops up when "Reply" is clicked
 
 # Events Filtered by Genre Page `/genres/:genreName`
+![events_genres](https://user-images.githubusercontent.com/89956996/184803466-9cf3c3ad-f419-47fa-8708-52597b6da5d3.jpg)
 
 # User Profile Page `/users/:username`
+![user_profile_upper](https://user-images.githubusercontent.com/89956996/184803502-8a3efe44-1e2a-45a1-8a30-1d9f8b303c6d.jpg)
+
+* In this view we can see the user's username, liked genres, and the top of their RSVPed events
+
+![user_profile_posts](https://user-images.githubusercontent.com/89956996/184803638-66e344b0-fd07-474a-8d0b-b810d0762d1f.jpg)
+
+* In this view we can see all of the posts that have been made by the user
+
+![user_profile_replies](https://user-images.githubusercontent.com/89956996/184803689-d1acfdf7-a29a-40fc-a981-1bb4de6a5669.jpg)
+
+* In this view we can see all of the replies by the user.
 
 # Current User's Profile Page `/profile`
+![profile_upper](https://user-images.githubusercontent.com/89956996/184803810-9c8ac84d-3478-49e8-81ca-9d0a16fefe77.jpg)
+
+* In this view we can see the the current user's username, liked genres, a button to edit those liked genres, and the top of their RSVPed events
+
+![profile_edit_genres](https://user-images.githubusercontent.com/89956996/184803903-c5d4b33e-2896-4a88-9aa9-d8033b1c1977.jpg)
+
+* This is the modal that pops up when the user selects the "Edit" button next to their list of liked genres
+
+![profile_posts](https://user-images.githubusercontent.com/89956996/184803991-e67b5de0-67b2-48ba-9fef-c2bf3ae77731.jpg)
+
+* In this view we can see all of the posts that have been made by the current user, note the edit and delete post buttons near the top of each post
 
 
+![profile_replies](https://user-images.githubusercontent.com/89956996/184804066-fe00dda7-7759-4105-919d-afbd0ff7de3c.jpg)
+
+* In this view we can see all of the replies by the current user, note the edit and delete reply buttons near the bottom of each reply
