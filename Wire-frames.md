@@ -14,7 +14,7 @@
 
 ![event_detail_board](https://user-images.githubusercontent.com/89956996/184803009-c1bafc60-bef4-4d1a-acf6-d0c5b6e13f38.jpg)
 
-* Here are the posts and replies that have been made for this event
+* Here are the posts and replies that have been made for this event, note the "New Post" button in the upper right, and the "Reply" button near the bottom of the post
 
 ![new_post](https://user-images.githubusercontent.com/89956996/184803095-f83e3089-2450-4193-a2e0-398984a9f2df.jpg)
 
