@@ -1,4 +1,4 @@
-#Welcome to the FestConxtn wiki!
+# Welcome to the FestConxtn wiki!
 ## Live Link: https://fest-conxtn.herokuapp.com/
 
 * [Backend API Documentation](https://github.com/gisales92/fest-conxtn/wiki/Backend-API-Documentation)
