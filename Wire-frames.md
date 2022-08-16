@@ -1,15 +1,14 @@
 # Home `/` 
 
+# Login `/login`
 
-# `/login` Login
+# Sign Up `/signup`
 
-# `/signup` Sign Up
+# Event Detail Page `/events/:eventId`
 
-# `/events/:eventId` Event Detail Page
+# Events Filtered by Genre Page `/genres/:genreName`
 
-# `/genres/:genreName` Events Filtered by Genre Page
+# User Profile Page `/users/:username`
 
-# `/users/:username` User Profile Page
-
-# `/profile` Current User's Profile Page
+# Current User's Profile Page `/profile`
 
