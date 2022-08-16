@@ -12,4 +12,5 @@
 `/users/:username`
 ## Current User Profile Page
 * Must be logged in
+
 `/profile`
