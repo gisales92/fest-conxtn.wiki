@@ -57,3 +57,5 @@
 ![profile_replies](https://user-images.githubusercontent.com/89956996/184804066-fe00dda7-7759-4105-919d-afbd0ff7de3c.jpg)
 
 * In this view we can see all of the replies by the current user, note the edit and delete reply buttons near the bottom of each reply
+
+![image](https://github.com/gisales92/fest-conxtn/assets/89956996/a472b94d-7ec1-41cd-a0d4-5d60bd4a5be5)
