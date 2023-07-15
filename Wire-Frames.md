@@ -2,7 +2,7 @@
 ![home](https://user-images.githubusercontent.com/89956996/184802760-95adae27-d8e5-4f16-9af4-5140d4cd1539.jpg)
 
 # Login `/login`
-![login](https://user-images.githubusercontent.com/89956996/184802770-6f0238a1-e49a-4666-81c4-98b5e575301b.jpg)
+[login](https://user-images.githubusercontent.com/89956996/184802770-6f0238a1-e49a-4666-81c4-98b5e575301b.jpg)
 
 # Sign Up `/signup`
 ![signup](https://user-images.githubusercontent.com/89956996/184802784-59c2b7c4-cbd7-4729-ab98-8c32ac44b68c.jpg)
